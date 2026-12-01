@@ -1,0 +1,17 @@
+{
+  "name": "懂她 · AI 聊天军师",
+  "short_name": "懂她助手",
+  "description": "粘贴老婆的消息，秒懂潜台词，生成不带 AI 味的高情商回复",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#faf8f6",
+  "theme_color": "#e11d48",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
